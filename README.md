@@ -1,14 +1,4 @@
-1. crear carpeta data/ y meter dentro database.db
-2. pasar de .env.example a .env y rellenar las claves y la direccion data/nombrebasedatos.db
-3. python -m venv .venv
-4. source . .venv/bin actibate
-5. pip install -r requirements.txt
-6. python run_ingestion.py 
-7. python main.py
-
-# Título de tu Proyecto
-
-*Añade aquí una breve descripción de tu proyecto (por ejemplo: "Sistema multi-agente para Text-to-SQL construido desde cero").*
+# Text-to-SQL Agents 
 
 ## Configuración Inicial
 
