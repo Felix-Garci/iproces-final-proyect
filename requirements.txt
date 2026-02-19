@@ -1,0 +1,8 @@
+pydantic
+pydantic-settings
+python-dotenv
+openai
+tenacity
+chromadb
+pytest
+pandas
